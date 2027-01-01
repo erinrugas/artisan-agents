@@ -1,0 +1,4 @@
+interface:
+  display_name: "Artisan UI"
+  short_description: "Build typed, accessible UI with existing frontend tools"
+  default_prompt: "Use $artisan-ui to implement the requested interaction using existing components, typed contracts, and relevant checks."

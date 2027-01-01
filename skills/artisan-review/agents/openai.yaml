@@ -1,0 +1,4 @@
+interface:
+  display_name: "Artisan Review"
+  short_description: "Review scoped changes and report concrete findings"
+  default_prompt: "Use $artisan-review to review the requested diff and report actionable findings without editing files."

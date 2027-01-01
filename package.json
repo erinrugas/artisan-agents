@@ -1,0 +1,20 @@
+{
+  "name": "artisan-agents-maintenance",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=26.15.1 <27"
+  },
+  "scripts": {
+    "test": "node --test",
+    "release": "node .github/release.mjs"
+  },
+  "devDependencies": {
+    "@semantic-release/core": "1.0.0",
+    "@semantic-release/commit-analyzer": "14.0.0",
+    "@semantic-release/release-notes-generator": "15.0.1",
+    "@semantic-release/github": "13.0.2",
+    "conventional-changelog-conventionalcommits": "10.4.3"
+  }
+}

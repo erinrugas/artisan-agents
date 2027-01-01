@@ -1,0 +1,4 @@
+interface:
+  display_name: "Artisan Auth Debug"
+  short_description: "Trace authentication and authorization failures"
+  default_prompt: "Use $artisan-auth-debug to diagnose the reported authentication or authorization issue without changing files."

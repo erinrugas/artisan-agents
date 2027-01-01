@@ -1,0 +1,4 @@
+interface:
+  display_name: "Artisan Setup"
+  short_description: "Orient a project and recommend a minimal local workflow"
+  default_prompt: "Use $artisan-setup to identify this project's stack, guidance, and verification commands without editing files."

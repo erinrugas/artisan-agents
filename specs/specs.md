@@ -1,6 +1,6 @@
 # Project Specs Template
 
-This is the shared source-of-truth loaded by all agents.
+Optional starting point for shared project requirements. Keep existing approved project documentation authoritative. Use this template only when the project needs it, and read it explicitly through the coding tool's supported instructions or task prompt; installation alone does not automatically load it.
 
 ## Overview
 - Product summary:

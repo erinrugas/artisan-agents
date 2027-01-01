@@ -1,0 +1,4 @@
+interface:
+  display_name: "Artisan Workflow"
+  short_description: "Coordinate scoped work from discovery through verification"
+  default_prompt: "Use $artisan-workflow to handle the requested task using project guidance, proportionate planning, and verification."

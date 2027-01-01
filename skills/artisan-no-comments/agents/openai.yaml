@@ -1,0 +1,4 @@
+interface:
+  display_name: "Artisan No Comments"
+  short_description: "Remove redundant comments while preserving useful context"
+  default_prompt: "Use $artisan-no-comments to remove redundant comments from the requested scope while preserving directives, public API docs, and non-obvious constraints."

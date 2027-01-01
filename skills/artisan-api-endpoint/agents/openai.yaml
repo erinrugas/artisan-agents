@@ -1,0 +1,4 @@
+interface:
+  display_name: "Artisan API Endpoint"
+  short_description: "Build API contracts with validation and focused tests"
+  default_prompt: "Use $artisan-api-endpoint to implement the requested API contract with authorization, validation, and focused tests."

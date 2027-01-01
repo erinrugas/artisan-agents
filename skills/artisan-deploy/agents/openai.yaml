@@ -1,0 +1,4 @@
+interface:
+  display_name: "Artisan Deploy"
+  short_description: "Assess release readiness and authorized deployments"
+  default_prompt: "Use $artisan-deploy to assess readiness for the requested environment without deploying."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Artisan Resume"
+  short_description: "Reconcile checkpoints with current code and remaining work"
+  default_prompt: "Use $artisan-resume to reconcile the named checkpoint with current code and report the next authorized task."

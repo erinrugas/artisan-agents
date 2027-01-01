@@ -1,0 +1,45 @@
+name: Check Skills
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  skills:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: '.node-version'
+      - run: npm ci
+      - run: npm audit --audit-level=high
+      - run: npm test
+      - name: Check skill discovery
+        run: npx --yes skills@1.13.1 add . --project --list
+      - name: Verify project installation and bundled resources
+        shell: bash
+        run: |
+          set -euo pipefail
+          test_project="$(mktemp -d)"
+          cd "$test_project"
+          printf 'Existing project instructions\n' > AGENTS.md
+          mkdir -p .agents/skills/framework-owned
+          printf 'Existing framework guidance\n' > .agents/skills/framework-owned/SKILL.md
+
+          npx --yes skills@1.13.1 add "$GITHUB_WORKSPACE" --project --skill '*' --agent codex --yes
+
+          for skill in "$GITHUB_WORKSPACE"/skills/*; do
+            test -f "$skill/agents/openai.yaml"
+            diff -r "$skill" ".agents/skills/$(basename "$skill")"
+          done
+          test "$(cat AGENTS.md)" = 'Existing project instructions'
+          test "$(cat .agents/skills/framework-owned/SKILL.md)" = 'Existing framework guidance'
+          test ! -e .agents/agents
+          test ! -e .agents/specs

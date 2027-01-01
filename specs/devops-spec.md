@@ -11,6 +11,9 @@ Use this file for infrastructure, CI/CD, and operational standards.
 - Build steps:
 - Test gates:
 - Deployment strategy:
+- Artifact identity and environment selection:
+- Deployment authorization and required current-artifact checks:
+- Post-deployment version/health verification:
 
 ## Configuration and Secrets
 - Secret storage approach:
@@ -26,3 +29,4 @@ Use this file for infrastructure, CI/CD, and operational standards.
 - Backup policy:
 - Restore test cadence:
 - Rollback procedure:
+- Schema/data compatibility limits of artifact rollback:
