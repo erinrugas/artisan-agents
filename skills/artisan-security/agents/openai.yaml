@@ -1,0 +1,4 @@
+interface:
+  display_name: "Artisan Security"
+  short_description: "Review Laravel and React security boundaries with evidence"
+  default_prompt: "Use $artisan-security to review the requested trust boundaries and report evidence without editing files."

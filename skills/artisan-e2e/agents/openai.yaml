@@ -1,0 +1,4 @@
+interface:
+  display_name: "Artisan E2E"
+  short_description: "Test user journeys with the project's browser tools"
+  default_prompt: "Use $artisan-e2e to plan and run the requested browser journey using the project's existing test setup and report acceptance-criteria coverage."

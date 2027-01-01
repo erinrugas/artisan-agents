@@ -1,0 +1,4 @@
+interface:
+  display_name: "Artisan Tenant Setup"
+  short_description: "Plan tenant onboarding and verify ownership isolation"
+  default_prompt: "Use $artisan-tenant-setup to inspect the project's tenancy rules and propose onboarding and isolation checks without creating data."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Artisan Best Practices"
+  short_description: "Review Laravel, React, and TypeScript engineering practices"
+  default_prompt: "Use $artisan-best-practices to review this change against the project's framework guidance without editing files."

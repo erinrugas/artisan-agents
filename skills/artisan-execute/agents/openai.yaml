@@ -1,0 +1,4 @@
+interface:
+  display_name: "Artisan Execute"
+  short_description: "Implement agreed plans and record verification evidence"
+  default_prompt: "Use $artisan-execute to implement the agreed plan within the existing authorization and report verification."

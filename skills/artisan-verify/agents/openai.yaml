@@ -1,0 +1,4 @@
+interface:
+  display_name: "Artisan Verify"
+  short_description: "Check criteria, tests, formatting, lint, types, and Rector"
+  default_prompt: "Use $artisan-verify to check the acceptance criteria and run relevant project tests and quality checks, reporting results and gaps."

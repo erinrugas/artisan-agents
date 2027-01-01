@@ -1,0 +1,4 @@
+interface:
+  display_name: "Artisan Plan"
+  short_description: "Plan stories, acceptance criteria, tasks, and useful checks"
+  default_prompt: "Use $artisan-plan to draft the requested story or plan with acceptance criteria, linked tasks, and tests, without implementing it or publishing tickets."

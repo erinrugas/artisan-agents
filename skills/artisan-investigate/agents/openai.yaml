@@ -1,0 +1,4 @@
+interface:
+  display_name: "Artisan Investigate"
+  short_description: "Trace real code to explain behavior and diagnose failures"
+  default_prompt: "Use $artisan-investigate to trace the reported behavior and explain the evidence without editing files."

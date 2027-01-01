@@ -13,9 +13,20 @@ Use this file to define testing strategy and release quality gates.
 - Fixtures/factories:
 
 ## Acceptance Matrix
+- Story/task and acceptance-criterion IDs:
 - Functional scenarios:
 - Role-based scenarios:
 - Error/retry scenarios:
+- API, component, and browser journey mapped to each relevant criterion:
+- Environment, fixtures, test/fake providers, and data cleanup:
+
+## Project Toolchain
+- Pest/PHPUnit and isolated backend test command:
+- Pint check/write commands and allowed scope:
+- Configured Rector dry-run/write commands:
+- PHPStan/Larastan, lint, formatting, and typecheck commands:
+- E2E/browser runner, configuration, targets, and commands:
+- Build/SSR and required CI gates:
 
 ## Performance and Reliability
 - SLO/SLA checks:
@@ -26,3 +37,5 @@ Use this file to define testing strategy and release quality gates.
 - Minimum checks to pass:
 - Manual QA checklist:
 - Regression checklist:
+- Final-code evidence for the story's definition of done:
+- Failed, flaky, skipped, blocked, and not-run checks with reasons:

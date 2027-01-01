@@ -1,0 +1,4 @@
+interface:
+  display_name: "Artisan TDD"
+  short_description: "Develop authorized behavior through red-green-refactor"
+  default_prompt: "Use $artisan-tdd to implement the authorized behavior in small red-green-refactor increments using the existing tests."

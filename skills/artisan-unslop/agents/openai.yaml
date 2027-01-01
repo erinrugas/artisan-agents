@@ -1,0 +1,4 @@
+interface:
+  display_name: "Artisan Unslop"
+  short_description: "Tighten supplied writing while preserving facts and meaning"
+  default_prompt: "Use $artisan-unslop to tighten the supplied writing while preserving facts, technical meaning, and necessary attribution."

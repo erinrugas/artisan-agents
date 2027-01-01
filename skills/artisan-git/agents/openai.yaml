@@ -1,0 +1,4 @@
+interface:
+  display_name: "Artisan Git"
+  short_description: "Handle scoped Git tasks using project permissions"
+  default_prompt: "Use $artisan-git to inspect the current changes and draft a commit message without staging, committing, or pushing."

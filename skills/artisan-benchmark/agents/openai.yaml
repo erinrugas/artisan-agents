@@ -1,0 +1,4 @@
+interface:
+  display_name: "Artisan Benchmark"
+  short_description: "Assess performance with comparable measurements"
+  default_prompt: "Use $artisan-benchmark to assess the proposed performance change with comparable measurements and clearly stated limits."
